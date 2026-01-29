@@ -1,0 +1,10 @@
+.not-for-sec {
+    position: relative;
+}
+
+.note-content {
+    position: absolute;
+    top: 0px;
+    left:20px;
+    width:100%;
+}
